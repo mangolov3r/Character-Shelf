@@ -9,7 +9,7 @@ SillyTavern 캐릭터를 폴더, 즐겨찾기, 메모로 정리하는 확장 프
 3. 아래 주소를 붙여넣고 설치합니다.
 
    ```
-   https://github.com/mangolov3r/SillyTavern-CharacterShelf
+   https://github.com/mangolov3r/Character-Shelf
    ```
 
 4. 화면을 새로고침합니다.
